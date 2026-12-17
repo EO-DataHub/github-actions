@@ -205,6 +205,7 @@ jobs:
         with:
           context: ${{ inputs.BUILD_CONTEXT }}
           push: true
+          sbom: true
           tags: ${{ steps.meta-auto.outputs.tags || steps.meta-override.outputs.tags || steps.meta-dev.outputs.tags }}
           labels: ${{ steps.meta-auto.outputs.labels || steps.meta-override.outputs.labels || steps.meta-dev.outputs.labels }}
           build-args: |
